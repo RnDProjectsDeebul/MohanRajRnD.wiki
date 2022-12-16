@@ -13,7 +13,7 @@ Input data x, Target y -> Prediction E[y] <br>
 * Given an input data x and discrete target classes y, the model predictions are E[y]
 
 **Regression**
-* Targets: Continuous - Real numbers ($\hat{y}$)
+* Targets: Continuous - Real numbers
 * Given an input data x and target real number y, the model predictions are E[y]
 
 The drawbacks are point estimate lacks the understanding of how spread or uncertain the predictions are. So insted of just predicting the expectation of y, the model must also estimate the variance of y. <br>
@@ -35,7 +35,8 @@ The probability distribution of the targets
 * Activation function outputs distribution parameters $\mu (mean), \sigma (standard deviation)$
 * Uses exponential activation function to satisfy one constraint: standard deviation must be strictly positive
 * Uses negative log likelihood of predicted _normal_ distribution to match the ground truth normal distribution (Gaussian loss)
-* y ~ Normal($\mu, \sigma^2$
+* y ~ Normal($\mu$, $\sigma^2$), where y is target label, Normal is likel* hun* hyy
+
 
 |Name| loss function | uncertatinty| output | distribution |
 |---|---|---|---|---|
