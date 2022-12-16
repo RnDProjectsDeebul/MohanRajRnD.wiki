@@ -51,7 +51,7 @@ The probability distribution of the targets
 |Likelihood | y ~ Categorical(p) | y ~ Normal( $\mu$, $\sigma^2$) |
 |Parameters | p = {p1,...,pk} | ( $\mu$, $\sigma^2$)|
 |Constraints | $\sum_{i} p_{i}$ = 1;  $p_{i}$ > 0| $\mu \in \mathbb{R}$; $\sigma$ > 0|
-|Loss function |- $$\sum_{i=1}^{K}$$ $y_{i}$ $logp_{i}$ | -log(N(y $\mu$, $\sigma^2$)) |
+|Loss function |- $$\sum_{i=1}^{K}$ $y_{i}$ $logp_{i}$$ | -log(N(y $\mu$, $\sigma^2$)) |
 
 # Evidential Neural networks
 Learning when the output of trained NN can be trusted and interpret when the model is uncertain or not confident in it's prediction <br>
