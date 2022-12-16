@@ -1,16 +1,23 @@
 **Objective:**  Probabilistic learning with deep neural networks for uncertainty estimation <br>
 **Motivation:**  Traditional deep learning model tend to propagate biases from training and are often susceptible to failures on brand new OOD data, meaning it is assumed that the training data is drawn from the same distribution as test data<br>
 **Result:** Model that can reliably and quickly estimate uncertainty in input data as well as model predictions<br>
-**Outcome:** Though the acuracy of model is slightly lower, the evidence for when to trust the model must be available<br>
+**Conclusion:** Though the acuracy of model is slightly lower, the evidence for when to trust the model must be available<br>
 
 
 # Deterministic Neural Networks
-## Classification
+**Classification**
 * Given an input data x and discrete target classes y, the model predictions are E[y]
 * Outputs: Discrete - Real numbers
-## Regression (continuous - Natural numbers)
+**Regression**
 * Given an input data x and target real number y, the model predictions are E[y]
 * Outputs: Continuous - Natural numbers
+
+Determinsitic neural networks model the expectation of our target, which results in the point estimate of prediction. 
+Input data x, Target y -> Prediction E[y] 
+
+The drawbacks are point estimate lacks the understanding of how spread or uncertain the predictions are. So insted of just predicting the expectation of y, the model must also estimate the variance of y.
+Input data x, Tragte y -> Prediction Var[y]
+
 
  
 Probability distributions: Softmax (discrete) & Gaussian (continuous)
