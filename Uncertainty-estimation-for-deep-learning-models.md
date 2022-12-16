@@ -35,7 +35,9 @@ The probability distribution of the targets
 * Activation function outputs distribution parameters $\mu (mean), \sigma (standard deviation)$
 * Uses exponential activation function to satisfy one constraint: standard deviation must be strictly positive
 * Uses negative log likelihood of predicted _normal_ distribution to match the ground truth normal distribution (Gaussian loss)
-* y ~ Normal($\mu$, $\sigma^2$), where y is target label, Normal is likel* hun* hyy
+* y ~ Normal($\mu$, $\sigma^2$), where y is target label, Normal is likel
+    * hun
+    * hyy
 
 
 |Name| loss function | uncertatinty| output | distribution |
