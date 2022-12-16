@@ -54,7 +54,7 @@ The probability distribution of the targets
 |Loss function | Cross Entropy $$-\sum_{i=1}^{K} y_{i} logp_{i}$$ | Negtaive Log-Likelihood $$-log(N(y \| \mu, \sigma^2))$$ |
 
 The drawbacks of likelihood is it's unreliable outputs, if the input is unlike anything during training. <br>
-Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilities of likelihood be anything, it cannot be trusted and confidence value is required. This is beacuse of the uncertainty and their types are: Aleatoric uncertainty and Epistemic uncertainty.
+Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilities of likelihood be anything, it cannot be trusted and confidence value is required. This is beacuse of the uncertainty and their types are:
 
 | Aleatoric | Epistemic |
 |---|---|
@@ -62,8 +62,17 @@ Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilit
 |Describes the confidence in input data | Describes the confidence of prediction |
 |High when input data is noisy | High when missing training data | 
 |Cannot be reduced by adding more data | Can be reduced by adding more data| 
+|Can be learned directly using NN with likelihood estimation techniques | Can be solved using Bayesian NN instead of deterministic NN| 
 
-# Evidential Neural Networks
+A standard or determinisitc NN with a give set of weights, passing in one input to the model multiple times will yield the same fixed output over and over again irrespective of number of iterations. Instead of single number weights, every single weight can be represented by a probability distribution, so that sampling of the weight distribution is performed for every single weight. This model is called as Bayesian Neural Networks.
+
+| Deterministic NN | Bayesian NN |
+|---|---|
+|Learn fixed set of weights $$W$$ | Learn posterior over weights $$P(W\|X,Y)$$ |
+|Describes the confidence in input data | Describes the confidence of prediction |
+
+
+# Evidential Deep learning
 Learning when the output of trained NN can be trusted and interpret when the model is uncertain or not confident in it's prediction <br>
 
 **Classification**
