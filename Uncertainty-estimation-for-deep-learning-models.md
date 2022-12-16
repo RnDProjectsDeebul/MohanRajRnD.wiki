@@ -53,5 +53,5 @@ The probability distribution of the targets
 |Constraints | $\sum_{i} p_{i}$ = 1;  $p_{i}$ > 0| $\mu \in \mathbb{R}$; $\sigma$ > 0|
 |Loss function | $$-\sum_{i=1}^{K} y_{i} logp_{i}$$ | $$-log(N(y \| \mu, \sigma^2))$$ |
 
-# Evidential Neural networks
+# Evidential Neural Networks
 Learning when the output of trained NN can be trusted and interpret when the model is uncertain or not confident in it's prediction <br>
