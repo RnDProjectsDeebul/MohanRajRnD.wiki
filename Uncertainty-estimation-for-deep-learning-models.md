@@ -45,5 +45,13 @@ The probability distribution of the targets
     * Normal is likelihood function
     * $\mu$, $\sigma^2$ are distribution parameters
 
+| - | Classification | Regression |
+|---|---|
+|Targets| y $\in$ {1,...,k} | y $\in$ $\mathbb{R}$ | 
+|Likelihood | y ~ Categorical(p) | y ~ Normal( $\mu$, $\sigma^2$) |
+|Parameters | p = {p1,...,pk} | ( $\mu$, $\sigma^2$)|
+|Constraints | $\sum_{i} p_{i}$ = 1; $p_{i}>0$ | $\mu$$\in$ $\mathbb{R}$; $\sigma$>0|
+|Loss function |  | |
+
 # Evidential Neural networks
 Learning when the output of trained NN can be trusted and interpret when the model is uncertain or not confident in it's prediction <br>
