@@ -5,19 +5,19 @@
 
 
 # Deterministic Neural Networks
-**Classification**
-* Given an input data x and discrete target classes y, the model predictions are E[y]
-* Outputs: Discrete - Real numbers
-
-**Regression**
-* Given an input data x and target real number y, the model predictions are E[y]
-* Outputs: Continuous - Natural numbers
-
 Determinsitic neural networks model the expectation of our target, which results in the point estimate of prediction. <br>
 Input data x, Target y -> Prediction E[y] <br>
 
+**Classification**
+* Targets: Discrete - Natural numbers 
+* Given an input data x and discrete target classes y, the model predictions are E[y]
+
+**Regression**
+* Targets: Continuous - Real numbers - $\hat{y}$
+* Given an input data x and target real number y, the model predictions are E[y]
+
 The drawbacks are point estimate lacks the understanding of how spread or uncertain the predictions are. So insted of just predicting the expectation of y, the model must also estimate the variance of y. <br>
-Input data x, Tragte y -> Prediction Var[y] <br>
+Input data x, Tragte y -> Prediction _Var_[y] <br>
 
 
  
