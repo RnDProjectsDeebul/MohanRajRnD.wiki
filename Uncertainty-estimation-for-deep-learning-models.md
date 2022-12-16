@@ -68,7 +68,7 @@ Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilit
 | Deterministic NN | Bayesian NN |
 |---|---|
 |Single number representation for every weight| Probability distribution representation for every weight|
-|Learn fixed set of weights $$W$$ | Learn posterior over weights $$P(W\|X,Y)$$ |
+|Learn fixed set of weights $$W$$ | Learn posterior over weights $$P(W\|X,Y)$$ Learns posterior with sampling methods such as dropout, ensembles|
 |Given a set of weights, passing in one input to the model multiple times will yield the same fixed output | sampling of the weight distribution is performed for every single weight resulting in slightly different outputs for different iterations|
 
 
