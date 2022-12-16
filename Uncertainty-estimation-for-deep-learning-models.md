@@ -35,7 +35,7 @@ The probability distribution of the targets
 
 **Regression**
 * Probability distribution over the entire real number line
-* Activation function outputs distribution parameters $\mu (mean), \sigma (standard deviation)$
+* Activation function outputs distribution parameters $\mu$ (mean), $\sigma$ (standard deviation)
 * Uses exponential activation function to satisfy one constraint: standard deviation must be strictly positive
 * Uses negative log likelihood of predicted _normal_ distribution to match the ground truth normal distribution (Gaussian loss)
 * y ~ Normal($\mu$, $\sigma^2$)
