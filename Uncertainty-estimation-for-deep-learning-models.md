@@ -64,12 +64,12 @@ Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilit
 |Cannot be reduced by adding more data | Can be reduced by adding more data| 
 |Can be learned directly using NN with likelihood estimation techniques | Can be solved using Bayesian NN instead of deterministic NN| 
 
-A standard or determinisitc NN with a give set of weights, passing in one input to the model multiple times will yield the same fixed output over and over again irrespective of number of iterations. Instead of single number weights, every single weight can be represented by a probability distribution, so that sampling of the weight distribution is performed for every single weight. This model is called as Bayesian Neural Networks.
 
 | Deterministic NN | Bayesian NN |
 |---|---|
+|Single number representation for every weight| Probability distribution representation for every weight|
 |Learn fixed set of weights $$W$$ | Learn posterior over weights $$P(W\|X,Y)$$ |
-|Describes the confidence in input data | Describes the confidence of prediction |
+|Given a set of weights, passing in one input to the model multiple times will yield the same fixed output | sampling of the weight distribution is performed for every single weight resulting in slightly different outputs for different iterations|
 
 
 # Evidential Deep learning
