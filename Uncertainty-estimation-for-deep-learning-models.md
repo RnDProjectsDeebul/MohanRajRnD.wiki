@@ -28,16 +28,20 @@ The probability distribution of the targets
 * Activation function outputs distribution parameters p (probabilities)
 * Uses softmax activation function to satisfy two constraints: each probability outputs had to be greater than 0 and sum all class probabilities are normalized to 1.
 * Uses negative log likelihood of predicted _multinomial_ distribution to match the ground truth category distribution (cross entropy loss)
-* y ~ Categorical(p), where y is class label, Categorical is likelihood function and p is distribution parameters (probabilities)
+* y ~ Categorical(p)
+    * y is class label
+    * Categorical is likelihood function
+    * p is distribution parameters (probabilities)
 
 **Regression**
 * Probability distribution over the entire real number line
 * Activation function outputs distribution parameters $\mu (mean), \sigma (standard deviation)$
 * Uses exponential activation function to satisfy one constraint: standard deviation must be strictly positive
 * Uses negative log likelihood of predicted _normal_ distribution to match the ground truth normal distribution (Gaussian loss)
-* y ~ Normal($\mu$, $\sigma^2$), where y is target label, Normal is likel
-    * hun
-    * hyy
+* y ~ Normal($\mu$, $\sigma^2$)
+    * y is target label
+    * Normal is likelihood function
+    * $\mu$, $\sigma^2$ are distribution parameters
 
 
 |Name| loss function | uncertatinty| output | distribution |
