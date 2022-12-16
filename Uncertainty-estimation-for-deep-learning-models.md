@@ -1,4 +1,4 @@
-Objective:   Probabilistic reasoning with deep neural networks for uncertainty estimation 
+Objective:   Probabilistic reasoning with deep neural networks for uncertainty estimation \newline
 Motivation:  
 
 Outcome:
