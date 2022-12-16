@@ -12,11 +12,11 @@
 * Given an input data x and target real number y, the model predictions are E[y]
 * Outputs: Continuous - Natural numbers
 
-Determinsitic neural networks model the expectation of our target, which results in the point estimate of prediction. 
-Input data x, Target y -> Prediction E[y] 
+Determinsitic neural networks model the expectation of our target, which results in the point estimate of prediction. <br>
+Input data x, Target y -> Prediction E[y] <br>
 
-The drawbacks are point estimate lacks the understanding of how spread or uncertain the predictions are. So insted of just predicting the expectation of y, the model must also estimate the variance of y.
-Input data x, Tragte y -> Prediction Var[y]
+The drawbacks are point estimate lacks the understanding of how spread or uncertain the predictions are. So insted of just predicting the expectation of y, the model must also estimate the variance of y. <br>
+Input data x, Tragte y -> Prediction Var[y] <br>
 
 
  
