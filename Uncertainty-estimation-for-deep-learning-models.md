@@ -45,6 +45,7 @@ The probability distribution of the targets
     * Normal is likelihood function
     * $\mu$, $\sigma^2$ are distribution parameters
 
+\centering
 |  | Classification | Regression |
 |---|---|---|
 |Targets| y $\in$ {1,...,k} | y $\in$ $\mathbb{R}$ | 
