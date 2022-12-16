@@ -7,7 +7,8 @@
 # Deterministic Neural Networks
 **Classification**
 * Given an input data x and discrete target classes y, the model predictions are E[y]
-* Outputs: Discrete - Real numbers <br>
+* Outputs: Discrete - Real numbers
+
 **Regression**
 * Given an input data x and target real number y, the model predictions are E[y]
 * Outputs: Continuous - Natural numbers
