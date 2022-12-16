@@ -111,8 +111,15 @@ Instead of sampling to learn posteriors such as in ensemble methods, the distrib
 |---|---|---|
 |Targets| y $\in$ {1,...,k} | y $\in$ $\mathbb{R}$ | 
 |Likelihood | y ~ Categorical(p) | y ~ Normal( $\mu$, $\sigma^2$) |
-|Evidential distribution| p ~ Dirichlet($\alpha$) | $\mu$, $\sigma^2$ ~ NormalInvGamma( $\gamma, \nu, \alpha, \beta$)|
+|Evidential distribution| p ~ Dirichlet( $\alpha$) | $\mu$, $\sigma^2$ ~ NormalInvGamma( $\gamma, \nu, \alpha, \beta$)|
 
 Normal Inverse Gamma and Dirichlet are the selected evidential distributions, because they are called conjugate priors. Their form makes the analytical computation for loss tractable.
+
+|  | Likelihood estimation| Bayesian NN |Evidential NN|
+|---|---|---|---|
+|Prior placed over| Data | Weights | Likelihood|
+|Weights are | Deterministic | Stochastic | Deterministic|
+|Fast (no sampling)| Yes | No | Yes|
+|Captures epistemic uncertainty| No | Yes | Yes |
 
 
