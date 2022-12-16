@@ -53,5 +53,19 @@ The probability distribution of the targets
 |Constraints | $\sum_{i} p_{i}$ = 1;  $p_{i}$ > 0| $\mu \in \mathbb{R}$; $\sigma$ > 0|
 |Loss function | Cross Entropy $$-\sum_{i=1}^{K} y_{i} logp_{i}$$ | Negtaive Log-Likelihood $$-log(N(y \| \mu, \sigma^2))$$ |
 
+The drawbacks of likelihood is it's unreliable outputs, if the input is unlike anything during training. <br>
+Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilities of likelihood be anything, it cannot be trusted and confidence value is required. This is beacuse of the uncertainty and their types are: Aleatoric uncertainty and Epistemic uncertainty.
+
+| Aleatoric | Epistemic |
+|---|---|
+|Data uncertainty| Model uncertainty |
+|Describes the confidence in input data | Describes the confidence of prediction |
+|High when input data is noisy | High when missing training data | 
+|Cannot be reduced by adding more data | Can be reduced by adding more data| 
+
 # Evidential Neural Networks
 Learning when the output of trained NN can be trusted and interpret when the model is uncertain or not confident in it's prediction <br>
+
+**Classification**
+* 
+* 
