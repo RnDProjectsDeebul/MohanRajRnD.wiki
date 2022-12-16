@@ -9,11 +9,11 @@ Determinsitic neural networks model the expectation of our target, which results
 Input data x, Target y -> Prediction E[y] <br>
 
 **Classification**
-* Targets: Discrete - Natural numbers 
+* Targets: Discrete - Natural numbers, y $\in$ {1,...,k}
 * Given an input data x and discrete target classes y, the model predictions are E[y]
 
 **Regression**
-* Targets: Continuous - Real numbers
+* Targets: Continuous - Real numbers, y $\in$ $\mathbb{R}$
 * Given an input data x and target real number y, the model predictions are E[y]
 
 The drawbacks are point estimate lacks the understanding of how spread or uncertain the predictions are. So insted of just predicting the expectation of y, the model must also estimate the variance of y. <br>
@@ -24,7 +24,8 @@ Input data x, Tragte y -> Prediction _Var_[y] <br>
 The probability distribution of the targets
 
 **Classification**
-* Probability distribution over discrete class categories, y $\in$ {1,...,k}
+* Targets: Discrete - Natural numbers, y $\in$ {1,...,k}
+* Probability distribution over discrete class categories
 * Activation function outputs distribution parameters p (probabilities)
 * Uses softmax activation function to satisfy two constraints: each probability outputs had to be greater than 0 and sum all class probabilities are normalized to 1.
 * Uses negative log likelihood of predicted _multinomial_ distribution to match the ground truth category distribution (cross entropy loss)
@@ -34,7 +35,8 @@ The probability distribution of the targets
     * p is distribution parameters (probabilities)
 
 **Regression**
-* Probability distribution over the entire real number line, y $\in$ $\mathbb{R}$
+* Targets: Continuous - Real numbers, y $\in$ $\mathbb{R}$
+* Probability distribution over the entire real number line
 * Activation function outputs distribution parameters $\mu$ (mean), $\sigma$ (standard deviation)
 * Uses exponential activation function to satisfy one constraint: standard deviation must be strictly positive
 * Uses negative log likelihood of predicted _normal_ distribution to match the ground truth normal distribution (Gaussian loss)
