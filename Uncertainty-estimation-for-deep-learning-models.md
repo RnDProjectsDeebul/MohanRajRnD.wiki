@@ -13,15 +13,25 @@ Input data x, Target y -> Prediction E[y] <br>
 * Given an input data x and discrete target classes y, the model predictions are E[y]
 
 **Regression**
-* Targets: Continuous - Real numbers - $\hat{y}$
+* Targets: Continuous - Real numbers ($\hat{y}$)
 * Given an input data x and target real number y, the model predictions are E[y]
 
 The drawbacks are point estimate lacks the understanding of how spread or uncertain the predictions are. So insted of just predicting the expectation of y, the model must also estimate the variance of y. <br>
 Input data x, Tragte y -> Prediction _Var_[y] <br>
 
 
- 
-Probability distributions: Softmax (discrete) & Gaussian (continuous)
+# Likelihood
+The probability distribution of the targets
+
+**Classification**
+* Probability distribution over discrete class categories
+* Uses softmax activation function to satisfy two constraints: each probability outputs had to be greater than 0 and sum all class probabilities are normalized to 1.
+* Uses cross entropy loss (negative log likelihood of predicted distribution to match the ground truth category distribution)
+
+**Regression**
+* Praa.................
+* Gaussian (continuous)
+* Uses
 
 |Name| loss function | uncertatinty| output | distribution |
 |---|---|---|---|---|
