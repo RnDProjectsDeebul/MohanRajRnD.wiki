@@ -5,7 +5,7 @@
 
 
 # Deterministic Neural Networks
-Determinsitic neural networks model the expectation of our target, which results in the point estimate of prediction. <br>
+Determinsitic neural networks model the expectation of our target, which results in the point estimate of prediction <br>
 Input data x, Target y -> Prediction E[y] <br>
 
 **Classification**
@@ -43,13 +43,5 @@ The probability distribution of the targets
     * Normal is likelihood function
     * $\mu$, $\sigma^2$ are distribution parameters
 
-
-|Name| loss function | uncertatinty| output | distribution |
-|---|---|---|---|---|
-|Deterministic Regression| mean square error| not modeled| $\hat{y}$| - |
-|Likelihood Regression | Maximum likelihood estimation | data| $\hat{y}$, $\sigma^2$| Normal |
-|Evidential Regression | Maximum likelihood estimation | data + model| $\hat{y}$,$\alpha$, $\beta$, $\lambda$  | Normal inverse gamma|
-
-Determinsitc NN: <br>
-Bayesian NN: <br>
-Evidential deep learning: Learning when the output of trained NN can be trusted and interpret when the model is uncertain or not confident in it's prediction <br>
+# Evidential Neural networks
+Learning when the output of trained NN can be trusted and interpret when the model is uncertain or not confident in it's prediction <br>
