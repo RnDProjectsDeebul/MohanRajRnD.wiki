@@ -63,7 +63,8 @@ Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilit
 |High when input data is noisy | High when missing training data | 
 |Cannot be reduced by adding more data | Can be reduced by adding more data| 
 |Can be learned directly using NN with likelihood estimation techniques | Can be solved using Bayesian NN instead of deterministic NN| 
-|For regression problem, giving data x to model with likelihood estimation technique provides ( $\mu$, $\sigma^2$), where $\sigma^2$ is the data uncertainty| For the same problem, giving data x to model with likelihood estimation texhniques and ensemble (many independently trained instances of the model), multiple ( $\mu$, $\sigma^2$) are produced. The variance of $\mu$ from multiple instances of ensemble is model uncertainty|
+|For regression problem, giving data x to model with likelihood estimation technique provides ( $\mu$, $\sigma^2$)| For the same problem, giving data x to model with likelihood estimation texhniques and ensemble (many independently trained instances of the model), multiple ( $\mu$, $\sigma^2$) are produced|
+|$\sigma^2$ is the data uncertainty | The variance of $\mu$ from multiple instances of ensemble is model uncertainty. If var[$\mu$] is lesser, the model is more confident and vice versa| 
 
 
 | Deterministic NN | Bayesian NN |
