@@ -50,7 +50,7 @@ The probability distribution of the targets
 |Targets| y $\in$ {1,...,k} | y $\in$ $\mathbb{R}$ | 
 |Likelihood | y ~ Categorical(p) | y ~ Normal( $\mu$, $\sigma^2$) |
 |Parameters | p = {p1,...,pk} | ( $\mu$, $\sigma^2$)|
-|Constraints | $\sum_{i} p_{i}$ = 1; $p_{i}>0$ | $\mu$$\in$ $\mathbb{R}$; $\sigma$>0|
+|Constraints | $\sum_{i} p_{i}$ = 1;  $p_{i}$ > 0| $\mu$$\in$ $\mathbb{R}$; $\sigma$ > 0|
 |Loss function | - | - |
 
 # Evidential Neural networks
