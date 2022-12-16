@@ -63,6 +63,7 @@ Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilit
 |High when input data is noisy | High when missing training data | 
 |Cannot be reduced by adding more data | Can be reduced by adding more data| 
 |Can be learned directly using NN with likelihood estimation techniques | Can be solved using Bayesian NN instead of deterministic NN| 
+|For regression problem, feeding data x to model with likelihood estimation technique provides ( $\mu$, $\sigma^2$), where $\sigma^2$ is the data uncertainty| .........|
 
 
 | Deterministic NN | Bayesian NN |
