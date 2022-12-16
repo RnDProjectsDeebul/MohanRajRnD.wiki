@@ -77,10 +77,9 @@ Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilit
 # Evidential Deep learning
 Instead of sampling to learn posteriors such as in ensemble methods, the distribution of the likelihood parameters can be learnt directly and are called as evidential deep learning. This distribution is a higher order distribution of the likelihood distributions and evidential deep learning directly estimates both aleatoric and epistemic uncertainty.
 |Low variance in $\mu$ and $\sigma^2$| Low uncertainty |
-|---|---|
 |High variance in $\sigma^2$| Data uncertainty|
 |High variance in $\mu$ | Model uncertainty|
 
 **Classification**
-* 
-* 
+* nnnnnnn
+* mmmmmm
