@@ -64,7 +64,7 @@ Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilit
 |Cannot be reduced by adding more data | Can be reduced by adding more data| 
 |Can be learned directly using NN with likelihood estimation techniques | Can be solved using Bayesian NN instead of deterministic NN| 
 |For regression problem, giving data x to model with likelihood estimation technique provides ( $\mu$, $\sigma^2$)| For the same problem, giving data x to model with likelihood estimation texhniques and ensemble (many independently trained instances of the model), multiple ( $\mu$, $\sigma^2$) are produced|
-|$\sigma^2$ is the data uncertainty | The variance of $\mu$ from multiple instances of ensemble is model uncertainty. If var[$\mu$] is lesser, the model is more confident and vice versa| 
+|$\sigma^2$ is the data uncertainty | The variance of $\mu$ from multiple instances of ensemble is model uncertainty. If var[ $\mu$] is lesser, the model is more confident and vice versa| 
 
 
 | Deterministic NN | Bayesian NN |
@@ -75,7 +75,11 @@ Example: Feeding a ship image in a Cat, Dog trained model. Though the probabilit
 
 
 # Evidential Deep learning
-Learning when the output of trained NN can be trusted and interpret when the model is uncertain or not confident in it's prediction <br>
+Instead of sampling to learn posteriors such as in ensemble methods, the distribution of the likelihood parameters can be learnt directly and are called as evidential deep learning. This distribution is a higher order distribution of the likelihood distributions and evidential deep learning directly estimates both aleatoric and epistemic uncertainty.
+|Low variance in $\mu$ and $\sigma^2$| Low uncertainty |
+|---|---|
+|High variance in $\sigma^2$| Data uncertainty|
+|High variance in $\mu$ | Model uncertainty|
 
 **Classification**
 * 
