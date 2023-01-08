@@ -3,7 +3,7 @@
 * CIFAR 10, Cross Entropy and Evidential
 * Write a blog on Evidential loss function
 
-## 15 January 2022
+## 15 January 2023
 * Retrospective - Make Evidential loss function work
 * Comparison of loss functions between evidential and cross entropy
 * Quantize and Comparison of loss functions between evidential and cross entropy
