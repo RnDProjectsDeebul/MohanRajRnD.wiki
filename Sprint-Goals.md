@@ -10,6 +10,8 @@
 * Quantize and Comparison of loss functions between evidential and cross entropy
 * Blog for evidential loss function (the paper "Evidential Deep Learning to Quantify Classification Uncertainty" has three proofs on loss fucntion, what are they and why are they important)
 * Test the loss function empirically
+    * Give different outputs and labels and calculate the loss from the function 
+    * Like unit testing - give inputs to a function and check the output
 * Deployment of CIFAR 10 with RESNET on Google coral and OAK-D
 * Deployment of FOMO model on Google coral and OAK-D
 
