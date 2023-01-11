@@ -1,7 +1,8 @@
-## 15 December 2022
-* Get approval for R&D proposal
-* CIFAR 10, Cross Entropy and Evidential
-* Write a blog on Evidential loss function
+## Overall Goal
+* Study effect of quantization on uncertainty estimation for classification(maybe regression)
+    * Subjective to quantization relevant to hardware (oakd camera , google coral, rasbery pi)
+* Refine goal
+
 
 ## 15 January 2023
 * Retrospective - Make Evidential loss function work
@@ -11,4 +12,10 @@
 * Test the loss function empirically
 * Deployment of CIFAR 10 with RESNET on Google coral and OAK-D
 * Deployment of FOMO model on Google coral and OAK-D
+
+
+## 15 December 2022
+* Get approval for R&D proposal
+* CIFAR 10, Cross Entropy and Evidential
+* Write a blog on Evidential loss function
 
