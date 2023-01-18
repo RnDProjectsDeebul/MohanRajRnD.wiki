@@ -14,7 +14,6 @@ By replacing the standard softmax output layer in the neural network with an out
 * From subjective logic interpretation, the belief mass for the k classes are from $b_{1}$, $b_{2}$, $b_{3}$,..... $b_{K}$ and is computed for a single class by $b_{i}$ = $\frac{e_{i}}{S}$ where $b_{k}$ $\geq$ 0
 * The uncertainty score is denoted by u and is $\geq$ 0
 * u + $\sum\limits_{k=1}^K$ $b_{k}$ = 1
-* Dirichlet mean, alpha/S (S = sum(alpha_i))
 
 
 
