@@ -5,9 +5,8 @@ Motivation: The distribution of the likelihood parameters can be learnt by model
 ## Subjective logic interpretation:
 Given a k mutually exclusive classes of training data, the belief mass for the k classes are from $b_{1}$, $b_{2}$, $b_{3}$,..... $b_{K}$. The uncertainty score is denoted by u. $b_{k}$ $\geq$ 0, u $\geq$ 0
 
-u + $\sum_{k=1}$ $b_{k}$ = 1
+u + $\sum\limits_{k=1}^K$ $b_{k}$ = 1
 
-$\sum\limits_{k=1}^n k$
 
 
 **Classification**
