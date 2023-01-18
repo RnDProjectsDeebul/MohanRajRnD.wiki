@@ -9,7 +9,7 @@ https://arxiv.org/abs/1806.01768
 ### Methodology
 By replacing the standard softmax output layer in the neural network with an output layer that outputs parameters of a Dirichlet distribution. Given a k mutually exclusive classes of training data
 * Replace the softmax layer with a ReLU layer to obtain evidences $e_{1}$, $e_{2}$, $e_{3}$,..... $e_{K}$
-* The Dirichlet distribution parameters $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$,..... $\alpha_{K}$ are then set to $\alpha_{i} = $\e_{i}$ + 1
+* The Dirichlet distribution parameters $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$,..... $\alpha_{K}$ are then set to $\alpha_{i} = \$e_{i}$ + 1
 * class probabilities estimate, Dirichlet mean, alpha/S (S = sum(alpha_i))
 
 ### Subjective logic interpretation:
