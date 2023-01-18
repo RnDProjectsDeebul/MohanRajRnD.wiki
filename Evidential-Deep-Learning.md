@@ -2,6 +2,11 @@ Problem Definition: The standard neural network with softmax output models only 
 
 Motivation: The distribution of the likelihood parameters can be learnt by modelling bayes risk to capture uncertainty. Learning this distribution directly is called evidential deep learning and is a higher order distribution of the likelihood distributions parameters. 
 
+## Subjective logic interpretation:
+Given a K mutually exclusive classes of training data, the be
+
+
+
 
 **Classification**
 * y ~ Categorical(p)
