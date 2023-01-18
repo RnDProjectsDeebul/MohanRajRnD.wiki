@@ -1,4 +1,3 @@
-# Evidential Deep learning
 Instead of sampling to learn posteriors such as in ensemble methods, the distribution of the likelihood parameters can be learnt directly and are called as evidential deep learning. This distribution is a higher order distribution of the likelihood distributions parameters and evidential deep learning directly estimates both aleatoric and epistemic uncertainty.
 
 **Classification**
