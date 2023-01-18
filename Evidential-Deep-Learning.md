@@ -3,7 +3,7 @@ Problem Definition: The standard neural network with softmax output models only 
 Motivation: The distribution of the likelihood parameters can be learnt by modelling bayes risk to capture uncertainty. Learning this distribution directly is called evidential deep learning and is a higher order distribution of the likelihood distributions parameters. 
 
 ## Subjective logic interpretation:
-Given a K mutually exclusive classes of training data, the belief mass for the k classes are from $b_{1}$, $b_{2}$, $b_{3}$,..... $b_{K}$. The uncertainty score is denoted by u. $b_{K}$ $\geq$ 0, u $\geq$ 0
+Given a K mutually exclusive classes of training data, the belief mass for the k classes are from $b_{1}$, $b_{2}$, $b_{3}$,..... $b_{K}$. The uncertainty score is denoted by u. $b_{k}$ $\geq$ 0, u $\geq$ 0
 
 
 
