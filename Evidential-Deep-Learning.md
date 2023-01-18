@@ -1,4 +1,4 @@
-Problem Definition: The standard neural network with softmax output models only the empirical risk and outputs point estimates leading to over confidence in predictions for OOD test data.
+Problem Definition: The standard neural network with softmax output models only the empirical risk and outputs point estimates for predictions. This leads to over confident predictions for OOD test data.
 
 Motivation: The distribution of the likelihood parameters can be learnt by modelling bayes risk to capture uncertainty. Learning this distribution directly is called evidential deep learning and is a higher order distribution of the likelihood distributions parameters. 
 
