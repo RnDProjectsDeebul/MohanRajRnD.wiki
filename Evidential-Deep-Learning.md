@@ -15,7 +15,13 @@ By replacing the standard softmax output layer in the neural network with an out
 * The uncertainty score is denoted by u and is $\geq$ 0
 * u + $\sum\limits_{k=1}^K$ $b_{k}$ = 1
 
+Proposition 1: For any $\alpha_{ij}$ $\geq$ 1, the inequality $L_{ij}^{var}$ < $L_{ij}^{err}$ is satisfied.
+i.e. The last prioritizes data fit over variance estimation.
 
+Proposition 2: For a given sample i with the correct label j, $L_{i}^{err}$ decreses when new evidence is added to $\alpha_{ij}$ and increases when evidence is removed from $\alpha_{ij}$
+i.e. The loss has a tendency to fit to the data
+
+Proposition 3: For a given sample i with the correct class label j, $L_{i}^{err}$ decreases when some evidence is removed from the biggest dirichilet parameter $\alpha_{ij}$ such that l $\neq$ j.
 
 
 **Classification**
