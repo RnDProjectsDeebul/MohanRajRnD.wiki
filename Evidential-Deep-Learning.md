@@ -10,9 +10,12 @@ https://arxiv.org/abs/1806.01768
 By replacing the standard softmax output layer in the neural network with an output layer that outputs parameters of a Dirichlet distribution. Given a k mutually exclusive classes of training data
 * Replace the softmax layer with a ReLU layer to obtain evidences $e_{1}$, $e_{2}$, $e_{3}$,..... $e_{K}$
 * The Dirichlet distribution parameters $\alpha_{1}$, $\alpha_{2}$, $\alpha_{3}$,..... $\alpha_{K}$ are then set to $\alpha_{i}$ = $e_{i}$ + 1
+* S = $\sum\limits_{i=1}^K$ $e_{i}$+1 
+* From subjective logic interpretation, the belief mass for the k classes are from $b_{1}$, $b_{2}$, $b_{3}$,..... $b_{K}$ and is computed for a single class by 
+* Dirichlet mean, alpha/S (S = sum(alpha_i))
 
-### Subjective logic interpretation:
-The belief mass for the k classes are from $b_{1}$, $b_{2}$, $b_{3}$,..... $b_{K}$. The uncertainty score is denoted by u. $b_{k}$ $\geq$ 0, u $\geq$ 0
+### :
+ The uncertainty score is denoted by u. $b_{k}$ $\geq$ 0, u $\geq$ 0
 u + $\sum\limits_{k=1}^K$ $b_{k}$ = 1
 The evidence for the k classes is $e_{k}$
 
