@@ -2,8 +2,18 @@ Problem Definition: The standard neural network with softmax output models only 
 
 Motivation: The distribution of the likelihood parameters can be learnt by modelling bayes risk to capture uncertainty. Learning this distribution directly is called evidential deep learning and is a higher order distribution of the likelihood distributions parameters. 
 
-## Subjective logic interpretation:
-Given a k mutually exclusive classes of training data, the belief mass for the k classes are from $b_{1}$, $b_{2}$, $b_{3}$,..... $b_{K}$. The uncertainty score is denoted by u. $b_{k}$ $\geq$ 0, u $\geq$ 0
+Evidential Deep Learning to Quantify Classification Uncertainty
+Murat Sensoy, Lance Kaplan, Melih Kandemir
+https://arxiv.org/abs/1806.01768
+
+### Methodology
+By replacing the standard softmax output layer in the neural network with an output layer that outputs parameters of a Dirichlet distribution. Given a k mutually exclusive classes of training data
+* Replace the softmax layer with a ReLU layer to obtain e_1, ..., e_K
+* The parameters alpha_1, ..., alpha_K of the Dirichlet distribution is then set to alpha_i = e_i + 1
+* class probabilities estimate, Dirichlet mean, alpha/S (S = sum(alpha_i))
+
+### Subjective logic interpretation:
+The belief mass for the k classes are from $b_{1}$, $b_{2}$, $b_{3}$,..... $b_{K}$. The uncertainty score is denoted by u. $b_{k}$ $\geq$ 0, u $\geq$ 0
 
 u + $\sum\limits_{k=1}^K$ $b_{k}$ = 1
 
