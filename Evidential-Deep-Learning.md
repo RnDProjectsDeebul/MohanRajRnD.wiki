@@ -16,8 +16,8 @@ By replacing the standard softmax output layer in the neural network with an out
 * u + $\sum\limits_{k=1}^K$ $b_{k}$ = 1
 
 **Evidential Loss** \
-* $L_{i}(\theta)$ = $\sum\limits_{j=1}^K$ ( $y_{ij}$ - E[ $p_{ij}$]) $^2$
-* 
+* $L_{i}(\theta)$ = $\sum\limits_{j=1}^K$ ( $y_{ij}$ - E[ $p_{ij}$]) $^2$ + Var($p_{ij}$)
+* $L_{i}(\theta)$ = $\sum\limits_{j=1}^K$ $L_{ij}^{err}$ + $L_{ij}^{var}$              
 
 
 Proposition 1: For any $\alpha_{ij}$ $\geq$ 1, the inequality $L_{ij}^{var}$ < $L_{ij}^{err}$ is satisfied.\
