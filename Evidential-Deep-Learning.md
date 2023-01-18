@@ -1,5 +1,7 @@
+Problem Definition: The standard neural network with softmax output models only the empirical risk and outputs point estimates leading to over confidence in predictions for OOD test data.
 
-Instead of sampling to learn posteriors such as in ensemble methods, the distribution of the likelihood parameters can be learnt directly and are called as evidential deep learning. This distribution is a higher order distribution of the likelihood distributions parameters and evidential deep learning directly estimates both aleatoric and epistemic uncertainty.
+Motivation: The distribution of the likelihood parameters can be learnt by modelling bayes risk to capture uncertainty. Learning this distribution directly is called evidential deep learning and is a higher order distribution of the likelihood distributions parameters. 
+
 
 **Classification**
 * y ~ Categorical(p)
