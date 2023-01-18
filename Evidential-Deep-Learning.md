@@ -2,8 +2,8 @@ Problem Definition: The standard neural network with softmax output models only 
 
 Motivation: The distribution of the likelihood parameters can be learnt by modelling bayes risk to capture uncertainty. Learning this distribution directly is called evidential deep learning and is a higher order distribution of the likelihood distributions parameters. 
 
-Evidential Deep Learning to Quantify Classification Uncertainty
-Murat Sensoy, Lance Kaplan, Melih Kandemir
+Evidential Deep Learning to Quantify Classification Uncertainty\
+Murat Sensoy, Lance Kaplan, Melih Kandemir\
 https://arxiv.org/abs/1806.01768
 
 ### Methodology
