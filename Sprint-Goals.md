@@ -5,9 +5,12 @@
 
 
 ## 15 February 2023
-* Retrospective - Evidential blog
-* Quantise CIFAR10 evidential loss MobileNet model
-* Outline for mid term report
+* Blog for evidential loss function (the paper "Evidential Deep Learning to Quantify Classification Uncertainty" has three proofs on loss fucntion, what are they and why are they important)
+* Test the loss function empirically
+    * Give different outputs and labels and calculate the loss from the function 
+    * Like unit testing - give inputs to a function and check the output
+* Deployment of CIFAR 10 with RESNET on OAK-D
+* Deployment of FOMO model on OAK-D
 
 
 ## 15 January 2023
