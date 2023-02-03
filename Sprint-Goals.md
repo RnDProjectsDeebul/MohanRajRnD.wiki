@@ -8,7 +8,6 @@
 * Retrospective - Evidential blog
 * Quantise CIFAR10 evidential loss MobileNet model
 * Outline for mid term report
-* Deployment of a quantised mobilenet model on oakd (target)
 
 
 ## 15 January 2023
