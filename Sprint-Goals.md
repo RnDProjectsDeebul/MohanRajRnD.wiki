@@ -4,6 +4,13 @@
 * Refine goal
 
 
+## 15 February 2023
+* Retrospective - Evidential blog
+* Quantise CIFAR10 evidential loss MobileNet model
+* Outline for mid term report
+* Deployment of a quantised mobilenet model on oakd (target)
+
+
 ## 15 January 2023
 * Retrospective - Make Evidential loss function work
 * Comparison of loss functions between evidential and cross entropy
