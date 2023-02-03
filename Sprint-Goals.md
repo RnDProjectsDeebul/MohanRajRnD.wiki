@@ -9,8 +9,13 @@
 * Test the loss function empirically
     * Give different outputs and labels and calculate the loss from the function 
     * Like unit testing - give inputs to a function and check the output
+* Report for loss function comparison
 * Deployment of CIFAR 10 with RESNET on OAK-D
+----
+* Deployment of FOMO model on Google coral
+* Deployment of CIFAR 10 with RESNET on coral
 * Deployment of FOMO model on OAK-D
+
 
 
 ## 15 January 2023
