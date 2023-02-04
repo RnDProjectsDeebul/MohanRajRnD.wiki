@@ -20,6 +20,7 @@
 
 ## 15 January 2023
 * Retrospective - Make Evidential loss function work
+* Blog on Quantization
 * Comparison of loss functions between evidential and cross entropy
 * Quantize and Comparison of loss functions between evidential and cross entropy
 * Blog for evidential loss function (the paper "Evidential Deep Learning to Quantify Classification Uncertainty" has three proofs on loss fucntion, what are they and why are they important)
