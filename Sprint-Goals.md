@@ -15,6 +15,7 @@
 * Deployment of FOMO model on Google coral
 * Deployment of CIFAR 10 with RESNET on coral
 * Deployment of FOMO model on OAK-D
+* Quantize and Comparison of loss functions between evidential and cross entropy
 
 
 
