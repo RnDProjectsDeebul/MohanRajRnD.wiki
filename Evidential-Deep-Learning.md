@@ -15,13 +15,13 @@ By replacing the standard softmax output layer in the neural network with an out
 * The uncertainty score is denoted by u and is $\geq$ 0
 * u + $\sum\limits_{k=1}^K$ $b_{k}$ = 1
 
-**Evidential Loss** 
+**Evidential Loss (Bayes risk with squared loss)** 
 * $L_{i}(\theta)$ = $\sum\limits_{j=1}^K$ ( $y_{ij}$ - E[ $p_{ij}$]) $^2$ + $Var(p_{ij}$)
 * $L_{i}(\theta)$ = $\sum\limits_{j=1}^K$ $L_{ij}^{err}$ + $L_{ij}^{var}$              
 
 
 Proposition 1: For any $\alpha_{ij}$ $\geq$ 1, the inequality $L_{ij}^{var}$ < $L_{ij}^{err}$ is satisfied.\
-i.e. The last prioritizes data fit over variance estimation
+i.e. The loss prioritizes data fit over variance estimation
 
 Proposition 2: For a given sample i with the correct label j, $L_{i}^{err}$ decreses when new evidence is added to $\alpha_{ij}$ and increases when evidence is removed from $\alpha_{ij}$\
 i.e. The loss has a tendency to fit to the data
