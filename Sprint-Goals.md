@@ -9,7 +9,7 @@
 * Test the loss function empirically
     * Give different outputs and labels and calculate the loss from the function 
     * Like unit testing - give inputs to a function and check the output
-* Report for loss function comparison
+* Report for loss function comparison: Loss (train/validation), Confusion matrix, Entropy, Calibration plot
 * Deployment of CIFAR 10 with RESNET on OAK-D
 ----
 * Deployment of FOMO model on Google coral
