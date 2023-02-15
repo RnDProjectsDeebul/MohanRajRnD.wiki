@@ -4,12 +4,13 @@
 * Refine goal
 
 ## 15 March 2023
+### Deploy quantised model on OAK-D & Coral
+### Find the list of quantisation methods supported by hardware
+
 * Retrospective - Improve evidential blog
 * Retrospective - Improve loss visualization
 * Retrospective - Debug Accuracy of evidential loss
-
 * Deployment of CIFAR 10 with RESNET on OAK-D/Coral
-
 * Experiment with Exponential activation and add to report
 * Experiment robustness(adversial attack) and add to report
 * Extract logits for cross entropy loss and perform entropy calculation without softmax
