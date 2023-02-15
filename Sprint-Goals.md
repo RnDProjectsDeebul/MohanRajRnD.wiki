@@ -3,6 +3,15 @@
     * Subjective to quantization relevant to hardware (oakd camera , google coral, rasbery pi)
 * Refine goal
 
+## 15 March 2023
+* Retrospective - Improve evidential blog
+* Retrospective - Improve loss visualization
+* Retrospective - Debug Accuracy of evidential loss
+
+* Deployment of CIFAR 10 with RESNET on OAK-D/Coral
+
+* Experiment with Exponential activation and add to report
+* Extract logits for cross entropy loss and perform entropy calculation without softmax
 
 ## 15 February 2023
 * Blog for evidential loss function (the paper "Evidential Deep Learning to Quantify Classification Uncertainty" has three proofs on loss fucntion, what are they and why are they important)
@@ -15,7 +24,6 @@
 * Deployment of FOMO model on Google coral
 * Deployment of CIFAR 10 with RESNET on coral
 * Deployment of FOMO model on OAK-D
-* Quantize and Comparison of loss functions between evidential and cross entropy
 
 
 
