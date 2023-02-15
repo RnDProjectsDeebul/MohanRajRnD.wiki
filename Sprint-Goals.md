@@ -11,6 +11,7 @@
 * Deployment of CIFAR 10 with RESNET on OAK-D/Coral
 
 * Experiment with Exponential activation and add to report
+* Experiment robustness(adversial attack) and add to report
 * Extract logits for cross entropy loss and perform entropy calculation without softmax
 
 ## 15 February 2023
