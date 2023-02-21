@@ -1,10 +1,10 @@
 ## Overall Goal
-* Study effect of quantization on uncertainty estimation for classification(maybe regression)
-    * Subjective to quantization relevant to hardware (oakd camera , google coral, raspberry pi)
+* Study effect of quantisation on uncertainty estimation for classification(maybe regression)
+    * Subjective to quantisation relevant to hardware (oakd camera , google coral, raspberry pi)
 * Refine goal
 ----
 * Configuration
-    * Qunatisation technique: PTQ static, PTQ Dynamic, QAT (only if compatible with hardware) 
+    * Quantisation technique: PTQ static, PTQ Dynamic, QAT (only if compatible with hardware) 
 
 * Experiments
     * Experiment 1: MobileNet, CIFAR10, Cross entropy loss
@@ -12,6 +12,7 @@
     * Experiemnt 3: MobileNet, CIAFR10, Evidential loss
     * Experiment 4: Quantised MobileNet, CIFAR10, Evidential loss
     * Experiment 5 to 8: Repeat experiments 1 to 4 with RoboCup dataset
+    * Experiment 9 to 16: Repeat experiemnts 1 to 8 for different quantisation method
 
 * Comparison set 1 (Experiments 1 to 4): 
     * Loss plot (training & validation)
