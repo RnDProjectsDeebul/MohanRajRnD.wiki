@@ -20,6 +20,8 @@
     * Confusion matrix (inference)
     * entropy plot (inference)
     * Calibration plot (inference)
+    * Accuracy plot for adversial attack
+
 * Comparison set 2 (Experiments 5 to 8)
     * Repeat Comparison set 1 
 ----
