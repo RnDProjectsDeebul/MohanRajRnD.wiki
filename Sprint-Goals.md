@@ -31,6 +31,7 @@
 ## 15 March 2023
 ### Deploy quantised model on OAK-D & Coral
 ### Find the list of quantisation methods supported by hardware
+(test for robocup, test for different quantisation methods)
 
 * Retrospective - Improve evidential blog
 * Retrospective - Improve loss visualization
