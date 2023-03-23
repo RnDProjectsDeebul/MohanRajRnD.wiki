@@ -23,6 +23,8 @@
     * Accuracy plot for adversial attack
     * Accuracy loss (inferencing)
     * FOC curve
+    * Latency 
+
 
 * Comparison set 2 (Experiments 5 to 8)
     * Repeat Comparison set 1 
