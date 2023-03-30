@@ -30,12 +30,12 @@
 ----
 
 ## 15 April 2023
+* Mid term report (30 Apr 2023)
 * Retrospective - Debug Accuracy of evidential loss
 * Experiment robustness(adversial attack) and add to report
 * Experiment with Exponential activation and add to report
 * Retrospective - Improve evidential blog
 * Retrospective - Improve loss visualization
-
 
 ## 15 March 2023
 **Deploy quantised model on OAK-D & Coral**
