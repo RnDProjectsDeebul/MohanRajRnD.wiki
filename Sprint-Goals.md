@@ -15,20 +15,20 @@
     * Experiment 9 to 16: Repeat experiemnts 1 to 8 for different quantisation method
 
 * Metrics
-    1. Classification
-       Train
+    1. Classification metrics
         * Loss plot (training & validation)
         * Accuracy plot (training & validation)
+        * Accuracy score (inference)
+        * Precision score (inference)
+        * Recall (inference)
+        * F1 score (inference)
         * Confusion matrix (inference)
-        * entropy plot (inference)
-    2. Uncertainty
+    2. Uncertainty metrics
+        * Entropy plot (inference)
         * Calibration plot (inference)
-        * Accuracy plot for adversial attack
-        * Accuracy loss (inferencing)
-        * FOC curve
-        * Latency 
-    3. Others
-
+    3. Other metrics
+        * Accuracy plot for adversarial attack (inference)
+        * Latency (inference)
 ----
 
 ## 15 March 2023
