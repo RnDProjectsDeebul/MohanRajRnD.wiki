@@ -15,11 +15,11 @@
     * Experiment 9 to 16: Repeat experiemnts 1 to 8 for different quantisation method
 
 * Metrics
-1. Classification
-    * Loss plot (training & validation)
-    * Accuracy plot (training & validation)
-    * Confusion matrix (inference)
-    * entropy plot (inference)
+    1. Classification
+        * Loss plot (training & validation)
+        * Accuracy plot (training & validation)
+        * Confusion matrix (inference)
+        * entropy plot (inference)
 2. Uncertainty
     * Calibration plot (inference)
     * Accuracy plot for adversial attack
