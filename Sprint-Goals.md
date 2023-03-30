@@ -6,8 +6,8 @@
 * Configuration
     * Quantisation technique: PTQ static, PTQ Dynamic, QAT (only if compatible with hardware) 
 
-* Experiments
-    * Experiment 1: MobileNet, CIFAR10, Cross entropy loss
+* Comparison
+    * 1: MobileNet, CIFAR10, Cross entropy loss
     * Experiemnt 2: Quantised Mobilenet, CIFAR10, Cross entropy loss
     * Experiemnt 3: MobileNet, CIAFR10, Evidential loss
     * Experiment 4: Quantised MobileNet, CIFAR10, Evidential loss
