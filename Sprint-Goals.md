@@ -16,17 +16,18 @@
 
 * Metrics
     1. Classification
+       Train
         * Loss plot (training & validation)
         * Accuracy plot (training & validation)
         * Confusion matrix (inference)
         * entropy plot (inference)
-2. Uncertainty
-    * Calibration plot (inference)
-    * Accuracy plot for adversial attack
-    * Accuracy loss (inferencing)
-    * FOC curve
-    * Latency 
-3. Others
+    2. Uncertainty
+        * Calibration plot (inference)
+        * Accuracy plot for adversial attack
+        * Accuracy loss (inferencing)
+        * FOC curve
+        * Latency 
+    3. Others
 
 ----
 
