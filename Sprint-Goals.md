@@ -37,8 +37,8 @@
 * Retrospective - Improve loss visualization
 
 ## 15 March 2023
-**Deploy quantised model on OAK-D & Coral**
-**Find the list of quantisation methods supported by hardware**
+* Deploy quantised model on OAK-D & Coral
+* Find the list of quantisation methods supported by hardware
 (test for different quantisation methods)
 ----
 * Retrospective - Improve evidential blog
