@@ -14,20 +14,20 @@
     * Experiment 5 to 8: Repeat experiments 1 to 4 with RoboCup dataset
     * Experiment 9 to 16: Repeat experiemnts 1 to 8 for different quantisation method
 
-* Comparison set 1 (Experiments 1 to 4): 
+* Metrics
+1. Classification
     * Loss plot (training & validation)
     * Accuracy plot (training & validation)
     * Confusion matrix (inference)
     * entropy plot (inference)
+2. Uncertainty
     * Calibration plot (inference)
     * Accuracy plot for adversial attack
     * Accuracy loss (inferencing)
     * FOC curve
     * Latency 
+3. Others
 
-
-* Comparison set 2 (Experiments 5 to 8)
-    * Repeat Comparison set 1 
 ----
 
 ## 15 March 2023
