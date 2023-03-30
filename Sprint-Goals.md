@@ -7,12 +7,10 @@
     * Quantisation technique: PTQ static, PTQ Dynamic, QAT (only if compatible with hardware) 
 
 * Comparison
-    * 1: MobileNet, CIFAR10, Cross entropy loss
-    * Experiemnt 2: Quantised Mobilenet, CIFAR10, Cross entropy loss
-    * Experiemnt 3: MobileNet, CIAFR10, Evidential loss
-    * Experiment 4: Quantised MobileNet, CIFAR10, Evidential loss
-    * Experiment 5 to 8: Repeat experiments 1 to 4 with RoboCup dataset
-    * Experiment 9 to 16: Repeat experiemnts 1 to 8 for different quantisation method
+    * ResNet18, CIFAR10, Cross entropy loss
+    * Quantised ResNet18, CIFAR10, Cross entropy loss
+    * ResNet18, CIAFR10, Evidential loss
+    * Quantised ResNet18, CIFAR10, Evidential loss
 
 * Metrics
     1. Classification metrics
@@ -31,15 +29,22 @@
         * Latency (inference)
 ----
 
-## 15 March 2023
-### Deploy quantised model on OAK-D & Coral
-### Find the list of quantisation methods supported by hardware
-(test for robocup, test for different quantisation methods)
+## 15 April 2023
+* Retrospective - Debug Accuracy of evidential loss
+* Experiment robustness(adversial attack) and add to report
+* Experiment with Exponential activation and add to report
+* Retrospective - Improve evidential blog
+* Retrospective - Improve loss visualization
 
+
+## 15 March 2023
+**Deploy quantised model on OAK-D & Coral**
+**Find the list of quantisation methods supported by hardware**
+(test for different quantisation methods)
+----
 * Retrospective - Improve evidential blog
 * Retrospective - Improve loss visualization
 * Retrospective - Debug Accuracy of evidential loss
-* Deployment of CIFAR 10 with RESNET on OAK-D/Coral
 * Experiment with Exponential activation and add to report
 * Experiment robustness(adversial attack) and add to report
 * Extract logits for cross entropy loss and perform entropy calculation without softmax
