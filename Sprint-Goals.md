@@ -26,7 +26,7 @@
     3. Other metrics
         * Accuracy plot for adversarial attack (inference)
         * Latency (inference)
-----
+
 
 ## 15 April 2023
 * Mid term report (30 Apr 2023)
