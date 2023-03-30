@@ -1,7 +1,6 @@
 ## Overall Goal
 * Study effect of quantisation on uncertainty estimation for classification(maybe regression)
     * Subjective to quantisation relevant to hardware (oakd camera , google coral, raspberry pi)
-* Refine goal
 ----
 * Configuration
     * Quantisation technique: PTQ static, PTQ Dynamic, QAT (only if compatible with hardware) 
