@@ -29,7 +29,7 @@
 
 
 ## 15 April 2023
-* Mid term report (30 Apr 2023)
+* Mid term report (30 Apr 2023) with MNIST
 * Retrospective - Debug Accuracy of evidential loss
 * Experiment robustness(adversial attack) and add to report
 * Experiment with Exponential activation and add to report
