@@ -1,6 +1,20 @@
 ## Overall Goal
-* Study effect of quantisation on uncertainty estimation for classification(maybe regression)
+* Study effect of quantisation on uncertainty estimation for classification
     * Subjective to quantisation relevant to hardware (oakd camera , google coral, raspberry pi)
+
+### Research Question
+1. List of quantisation techniques available and relevant to devices under test?
+2. Impact of quantisation on uncertainty estimation for classification tasks 
+   2.1 EDL MSE
+   2.2 EDL LOG
+   2.3 EDL DIGAMMA
+   2.4 DUM
+   2.5 DUQ
+   2.6 Hardware execution/runtime
+3. Impact of quantisation on dataset complexity (inter-class confusion, size)
+
+
+
 ----
 * Configuration
     * Quantisation technique: PTQ static, PTQ Dynamic, QAT (only if compatible with hardware) 
