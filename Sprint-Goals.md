@@ -13,18 +13,7 @@
    * Hardware execution/runtime
 3. Impact of quantisation on dataset complexity (inter-class confusion, size)
 
-
-
 ----
-* Configuration
-    * Quantisation technique: PTQ static, PTQ Dynamic, QAT (only if compatible with hardware) 
-
-* Comparison
-    * ResNet18, CIFAR10, Cross entropy loss
-    * Quantised ResNet18, CIFAR10, Cross entropy loss
-    * ResNet18, CIAFR10, Evidential loss
-    * Quantised ResNet18, CIFAR10, Evidential loss
-
 * Metrics
     1. Classification metrics
         * Loss plot (training & validation)
@@ -41,6 +30,7 @@
         * Accuracy plot for adversarial attack (inference)
         * Latency (inference)
 
+---
 
 ## 15 April 2023
 * Mid term report (30 Apr 2023) with MNIST
