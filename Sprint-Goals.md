@@ -32,6 +32,7 @@
 
 ---
 ## Key pending tasks
+* Find loss deployment limitations on HW
 * Add DUM loss function
 * Add DUQ loss function
 * Perform experiments with one more dataset
