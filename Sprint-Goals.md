@@ -36,16 +36,15 @@
 * Add DUM loss function
 * Add DUQ loss function
 * Perform experiments with one more dataset
+* Revise plots
+* Find conferences
+* Add related work (first half)
 
 ## 15 June 2023
 * Add DUM loss function
 * Add DUQ loss function
 * Add robustness study
-* Perform experiments with one more dataset
-* Identify the classification issue towards first class for EDL_MSE with CIFAR10
-* Revise plots
-* Find conferences
-* Add related work (first half)
+
 
 ## 15 April 2023
 * Mid term report (30 Apr 2023) with MNIST
